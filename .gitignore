@@ -1,2 +1,6 @@
 /target
 Cargo.lock
+african_head.obj
+profile.json.gz
+african_head_diffuse.png
+.vscode/launch.json

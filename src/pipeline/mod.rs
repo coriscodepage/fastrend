@@ -1,6 +1,7 @@
 pub mod raster;
 pub mod varyings;
 pub mod shaders;
+pub mod assembly;
 
 use std::sync::Arc;
 
